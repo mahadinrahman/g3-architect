@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+header{
+    background-color: rgba(255, 144, 14, 0.1);;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar h3{
+    color: dark 01;
+    font-size: 2rem ;
+    font-weight: 700;
+}
+.nav-link{
+    display: flex;
+    gap: 40px;
+}
+.nav-link li{
+    list-style: none;
+}
+.nav-links{
+    text-decoration:none;
+    font-weight: 500;
+    color: dark 02;
+}
+
+.navbar , .banner{
+     max-width:1050px ;
+     margin: 0 auto;
+}
+.banner{
+    text-align: center;
+}
+.banner .banner-top{
+    max-width: 700px;
+    margin: 0 auto;
+}
+.banner h1{
+    color:dark 01;
+    font-size:3.5rem;
+    font-weight: 700;
+    line-height: 4rem;
+
+}
+.banner p{
+    color:dark 01;
+    margin-bottom: 30px;
+    
+}
+.btn{
+    background-color: rgba(255, 144, 14, 1);
+    border-radius: 8px;
+    color:rgba(255, 255, 255, 1);
+    border:none;
+    width: 8rem;
+    height: 3rem;
+    margin-bottom: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+
+}
+.banner img{
+    max-width:1050px;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+@media screen and (max-width:576px){
+    .navbar{
+    flex-direction: column;
+   
+}
+.nav-link{
+     flex-direction: column;
+    gap: 20px;
+    
+}
+
+}
+
+main , footer{
+    max-width: 1050px;
+    margin: 0 auto;
+}
+.team-section{
+    margin-top: 65px;
+    display:flex;
+    gap:56px ;
+}
+.img-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 24px;
+}
+.img-container img{
+    border-radius: 8px;
+    
+    width: 100%;
+}
+.our-features{
+    margin-top: 50px;
+    width: 530px;
+    height: 342px;
+    
+}
+.our-features p{
+    color: rgba(114, 114, 114, 1);
+    line-height: 26px;
+}
+.our-features h3{
+    font-size: 2.5rem;
+    line-height: 3rem;
+    font-weight: 700;
+}
+.our-features h3 .three{
+    color:rgba(114, 114, 114, 1);
+}
+.our-features h3 .one{
+    color: Dark 01;
+}
+.our-features h3 .komla{
+    color:rgba(255, 144, 14, 1);
+}
+
+@media screen and (max-width:576px){
+      .team-section {
+        flex-direction: column;
+       gap:20px;
+
+      }
+    .img-container{
+        grid-template-columns: repeat(1,1fr);
+        margin: 20px;
+        
+
+    }
+    .our-features{
+        margin: 20px;
+        width: 100%;
+        height: 100%;
+    }
+}
+     .team-display{
+        display: flex;
+        width: 1050px;
+        margin-top: 100px;
+        gap:40px;
+     }
+     .team-display img{
+        
+        max-width:600px ;
+        border-radius: 8px;
+      }
+    .card{
+       border-radius: 8px;
+       box-shadow: 0px 4px 30px 0px rgba(0, 0, 0, 0.06);
+       background-color: rgba(255, 255, 255, 1); 
+       width: 400px;
+       padding: 10px;
+       margin-bottom: 20px;
+       
+    }
+.team-container{
+    width: 400px;
+    margin-bottom: 10px;
+    
+}
+.team-container p{
+    font-size: .8rem;
+    color: rgba(114, 114, 114, 1);
+}
+.team-container h3{
+    padding-left: 10px;
+    border-left: 5px solid  rgba(255, 144, 14, 1);
+    color: rgba(19, 19, 19, 1);
+    font-size: 2.3rem;
+    font-weight: 700;
+    line-height: 56px;
+
+}
+.card h4{
+    font-size: 18px;
+    font-weight: 600;
+    color: rgba(19, 19, 19, 1);
+    margin-top: 0px;
+    margin-bottom: 0px;
+    
+}
+.card p{
+    font-size:.8rem ;
+    color: rgba(114, 114, 114, 1);
+}
+.my-btn{
+    background-color: rgba(255, 144, 14, 1);
+    border-radius: 8px;
+    color:rgba(255, 255, 255, 1);
+    border:none;
+    width: 170px;
+    height: 100px;
+    padding: 10px;
+    margin-left: -70px;
+    margin-top: -50px;
+   
+}
+.my-btn .btn1{
+     font-size: 1.8rem;
+     font-weight: 600;
+}
+.my-btn .btn2{
+    font-size: 1rem;
+    font-weight: 500;
+}
+@media screen and (max-width:576px){
+    .team-display{
+        flex-direction: column;
+        width: 100%;
+        margin: 0 auto;
+    }
+    .team-display img{
+        width: 100%;
+        }
+    .my-btn{
+        margin-top: 20px;
+        margin-left:20px;
+    }
+    
+}
+
+
